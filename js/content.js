@@ -235,6 +235,7 @@ window.SITE_CONTENT = {
         { k: "Email", v: "mdcasaburi@gmail.com", href: "mailto:mdcasaburi@gmail.com" },
         { k: "LinkedIn", v: "linkedin.com/in/mariano-casaburi-2148ab45", href: "https://www.linkedin.com/in/mariano-casaburi-2148ab45" },
         { k: "GitHub", v: "github.com/ingachille82", href: "https://github.com/ingachille82" },
+        { k: "YouTube", v: "youtube.com/@marianocasaburi7354", href: "https://www.youtube.com/@marianocasaburi7354" },
       ],
     },
   },
@@ -473,6 +474,7 @@ window.SITE_CONTENT = {
         { k: "Email", v: "mdcasaburi@gmail.com", href: "mailto:mdcasaburi@gmail.com" },
         { k: "LinkedIn", v: "linkedin.com/in/mariano-casaburi-2148ab45", href: "https://www.linkedin.com/in/mariano-casaburi-2148ab45" },
         { k: "GitHub", v: "github.com/ingachille82", href: "https://github.com/ingachille82" },
+        { k: "YouTube", v: "youtube.com/@marianocasaburi7354", href: "https://www.youtube.com/@marianocasaburi7354" }
       ],
     },
   },
