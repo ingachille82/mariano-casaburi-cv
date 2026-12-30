@@ -268,6 +268,10 @@ window.SITE_CONTENT = {
       ctaPrimary: "Get in touch",
       ctaSecondary: "Download CV",
       cvHref: "assets/EN_august26_CV_MarianoCasaburi.pdf",
+      cvButtons: [
+        { label: "Download CV · Software QA & Test Automation", href: "assets/ENG_Test_december26_CV_MarianoCasaburi.pdf" },
+        { label: "Download CV · Studies & Satellite Telecommunications", href: "assets/ENG_Sat_december26_CV_MarianoCasaburi.pdf" },
+      ],
       sectionLabel: "Explore the profile",
       cards: [
         { key: "about", n: "01", title: "About", desc: "15 years in IT across testing, development and training." },
