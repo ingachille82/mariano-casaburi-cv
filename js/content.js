@@ -17,14 +17,18 @@ window.SITE_CONTENT = {
       projects: "Progetti",
       contact: "Contatti",
     },
-    footer: "Curriculum Vitae — aggiornato ad Ottobre 2026",
+    footer: "Curriculum Vitae — aggiornato ad Agosto 2026",
     home: {
       eyebrow: "Curriculum Vitae",
       title: "Mariano Casaburi",
       role: "Ingegneria delle Telecomunicazioni / Software QA Specialist",
       ctaPrimary: "Scrivimi",
       ctaSecondary: "Scarica il CV",
-      cvHref: "assets/IT_ottobre26_CV_MarianoCasaburi.pdf",
+      cvHref: "assets/IT_agosto26_CV_MarianoCasaburi.pdf",
+      cvButtons: [
+        { label: "Scarica il CV · Software QA e Test Automation", href: "assets/IT_Test_dicembre26_CV_MarianoCasaburi.pdf" },
+        { label: "Scarica il CV · Studi e Telecomunicazioni Satellitari", href: "assets/IT_Sat_dicembre26_CV_MarianoCasaburi.pdf" },
+      ],
       sectionLabel: "Esplora il profilo",
       cards: [
         { key: "about", n: "01", title: "Chi sono", desc: "15 anni nell'IT tra test, sviluppo e formazione." },
@@ -48,7 +52,7 @@ window.SITE_CONTENT = {
       ],
       extra: { label: "Patente", value: "Tipo B" },
       sections: [
-{
+        {
           subtitle: "Esperienza come QA Specialist / Software Test Engineer presso Alten Italia",
           paragraphs: [
             "Da Aprile 2024 ricopro il ruolo di QA Specialist per Aruba, sul progetto SIMPL per la Commissione Europea, https://simpl-programme.ec.europa.eu/dashboard/home.",
@@ -256,14 +260,14 @@ window.SITE_CONTENT = {
       projects: "Projects",
       contact: "Contact",
     },
-    footer: "Curriculum Vitae — updated October 2026",
+    footer: "Curriculum Vitae — updated August 2026",
     home: {
       eyebrow: "Curriculum Vitae",
       title: "Mariano Casaburi",
       role: "Telecommunications Engineering / Software QA Specialist",
       ctaPrimary: "Get in touch",
       ctaSecondary: "Download CV",
-      cvHref: "assets/EN_october26_CV_MarianoCasaburi.pdf",
+      cvHref: "assets/EN_august26_CV_MarianoCasaburi.pdf",
       sectionLabel: "Explore the profile",
       cards: [
         { key: "about", n: "01", title: "About", desc: "15 years in IT across testing, development and training." },
@@ -287,7 +291,7 @@ window.SITE_CONTENT = {
       ],
       extra: { label: "Driving licence", value: "Category B" },
       sections: [
-{
+        {
           subtitle: "Experience as QA Specialist / Software Test Engineer at Alten Italia",
           paragraphs: [
             "Since April 2024 I have been QA Specialist for Aruba, on the SIMPL project for the European Commission, https://simpl-programme.ec.europa.eu/dashboard/home.",
@@ -474,7 +478,7 @@ window.SITE_CONTENT = {
         { k: "Email", v: "mdcasaburi@gmail.com", href: "mailto:mdcasaburi@gmail.com" },
         { k: "LinkedIn", v: "linkedin.com/in/mariano-casaburi-2148ab45", href: "https://www.linkedin.com/in/mariano-casaburi-2148ab45" },
         { k: "GitHub", v: "github.com/ingachille82", href: "https://github.com/ingachille82" },
-        { k: "YouTube", v: "youtube.com/@marianocasaburi7354", href: "https://www.youtube.com/@marianocasaburi7354" }
+        { k: "YouTube", v: "youtube.com/@marianocasaburi7354", href: "https://www.youtube.com/@marianocasaburi7354" },
       ],
     },
   },

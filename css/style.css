@@ -665,4 +665,6 @@ a:focus-visible, button:focus-visible{
   .orbit-grid{ grid-template-columns: 1fr; }
   .card-grid{ grid-template-columns: 1fr; }
   .hero{ padding: 68px 0 40px; }
+  .hero-actions{ padding: 0 20px; }
+  .hero-actions .btn{ max-width: 100%; justify-content: center; text-align: center; }
 }
