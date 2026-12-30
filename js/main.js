@@ -88,7 +88,9 @@
         <p class="role">${esc(h.role)}</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="contact.html">${esc(h.ctaPrimary)}</a>
-          <a class="btn btn-ghost" href="${esc(h.cvHref)}" target="_blank" rel="noopener" download>${esc(h.ctaSecondary)}</a>
+          ${(h.cvButtons || [{ label: h.ctaSecondary, href: h.cvHref }]).map((b) =>
+            `<a class="btn btn-ghost" href="${esc(b.href)}" target="_blank" rel="noopener" download>${esc(b.label)}</a>`
+          ).join("")}
         </div>
       </section>
       <section class="wrap">
